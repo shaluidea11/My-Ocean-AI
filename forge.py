@@ -73,7 +73,8 @@ def _evalgen_shortfall(trace_path: Path) -> str | None:
 
 
 def _fallback_definition(chunks: list[dict[str, Any]], tools: list[dict[str, str]], output: Path) -> dict[str, Any]:
-    definition = {"system_prompt": "Answer only from retrieved context, cite sources, and refuse unsupported questions.",
+    system_prompt = (ROOT / "prompts" / "fallback_agent.md").read_text(encoding="utf-8").strip()
+    definition = {"system_prompt": system_prompt,
                   "chunking": {"chunk_size": 800, "overlap": 120}, "retrieval": {"method": "bm25", "top_k": 5},
                   "temperature": 0.2, "knowledge_base": chunks, "tools": tools,
                   "output_contract": {"answer": "string", "citations": [{"doc": "string", "page": "integer"}], "refused": "boolean"}}

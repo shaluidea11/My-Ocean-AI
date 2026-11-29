@@ -23,8 +23,12 @@ NUMBER = re.compile(r"(?<!\w)[+-]?\d+(?:\.\d+)?%?(?!\w)")
 STOP_WORDS = {"the", "a", "an", "is", "are", "was", "were", "and", "or", "to", "of", "in", "on", "it", "this", "that", "from", "with", "as", "for", "i", "could", "cannot", "cant", "not", "find", "know", "enough", "information", "available", "source", "context", "answer", "unable"}
 
 
+def _fallback_rule(name: str) -> str:
+    return (ROOT / "prompts" / f"optimizer_rule_{name}.md").read_text(encoding="utf-8").strip()
+
+
 class RuleProposal(BaseModel):
-    rule: str = "Answer only from supported evidence; otherwise refuse."
+    rule: str = ""
 
 
 def _classify_failure(case: dict[str, Any], result: dict[str, Any], score: dict[str, Any]) -> tuple[str, str]:
@@ -92,12 +96,12 @@ def _apply_fix(definition: dict[str, Any], category: str, failures: list[dict[st
         prompt = template.replace("{{system_prompt}}", str(changed.get("system_prompt", ""))[:3000])
         prompt = prompt.replace("{{failures}}", cases)
         rule = json_call(prompt, RuleProposal).rule.strip().replace("\n", " ")[:300]
-        rule = rule or "Answer directly, use the requested output format, and cite the supporting document."
+        rule = rule or _fallback_rule("default")
         changed["system_prompt"] = (str(changed.get("system_prompt", "")).rstrip() + "\n" + rule).strip()
         return changed, f"appended one prompt rule: {rule}", "The context was available but answer quality or format failed."
 
     if category == "hallucination":
-        rule = "Answer only from the retrieved context; if the context does not support an answer, refuse."
+        rule = _fallback_rule("hallucination")
         if rule not in str(changed.get("system_prompt", "")):
             changed["system_prompt"] = (str(changed.get("system_prompt", "")).rstrip() + "\n" + rule).strip()
         temperature = float(changed.get("temperature", 0.2))
@@ -109,11 +113,8 @@ def _apply_fix(definition: dict[str, Any], category: str, failures: list[dict[st
         for item in failures
     )
     answerable_refusals = len(failures) - refusal_needed
-    rule = (
-        "When retrieved evidence answers the question, answer it instead of refusing."
-        if answerable_refusals >= refusal_needed
-        else "Refuse questions that are outside scope or unsupported by retrieved evidence."
-    )
+    rule_name = "answerable_refusal" if answerable_refusals >= refusal_needed else "unsupported_refusal"
+    rule = _fallback_rule(rule_name)
     changed["system_prompt"] = (str(changed.get("system_prompt", "")).rstrip() + "\n" + rule).strip()
     return changed, f"appended refusal rule: {rule}", "Refusal behavior failed on one or more evaluation cases."
 

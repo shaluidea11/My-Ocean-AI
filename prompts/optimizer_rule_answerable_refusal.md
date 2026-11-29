@@ -1,0 +1,1 @@
+When retrieved evidence answers the question, answer it instead of refusing.

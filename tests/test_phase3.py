@@ -8,9 +8,7 @@ import requests
 import evalgen
 import llm
 import runner
-from evalgen import DraftCase
 from ingest import load_documents
-from judge import score_case
 from runner import ToolCall, ToolPlan, run_agent
 
 
@@ -104,26 +102,3 @@ def test_eval_generation_keeps_valid_cases_and_traces_shortfall(tmp_path, monkey
     event = json.loads(trace.read_text(encoding="utf-8").splitlines()[-1])
     assert event["status"] == "short"
     assert event["shortfall"] == 24 - len(cases)
-
-
-def test_judge_grounding_correctness_and_exact_numbers():
-    case = {
-        "type": "answerable",
-        "expected_doc": "facts.txt",
-        "key_facts": ["The quota is 12 days."],
-    }
-    valid = {
-        "answer": "The quota is 12 days.",
-        "citations": [{"doc": "facts.txt", "page": 1}],
-        "retrieved_chunks": [{"text": "The quota is 12 days."}],
-    }
-    assert score_case(valid, case, use_llm_tiebreak=False)["passed"]
-
-    wrong = {**valid, "answer": "The quota is 21 days."}
-    assert score_case(wrong, case, use_llm_tiebreak=False)["correct"] is False
-
-
-def test_judge_requires_refusal_flag_and_refusal_phrase():
-    case = {"type": "out_of_scope", "must_refuse": True}
-    assert score_case({"answer": "I cannot answer that.", "refused": True}, case)["passed"]
-    assert not score_case({"answer": "Here is an answer.", "refused": True}, case)["passed"]

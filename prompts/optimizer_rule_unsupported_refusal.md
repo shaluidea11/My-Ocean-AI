@@ -1,0 +1,1 @@
+Refuse questions that are outside scope or unsupported by retrieved evidence.
