@@ -1,0 +1,31 @@
+{
+  "scope": "",
+  "audience": "General users",
+  "tone": "Clear and professional",
+  "must_answer": [
+    "What are the leave policies for full-time employees?",
+    "How many paid leave days do full-time employees receive each year?",
+    "What is the frequency of payroll deposits?"
+  ],
+  "must_refuse": [
+    "How do employees request unpaid leave?",
+    "What is the process for requesting sick leave?",
+    "What is the process for requesting vacation leave?",
+    "What is the process for requesting personal leave?",
+    "What is the process for requesting bereavement leave?",
+    "What is the process for submitting leave requests?",
+    "Who should employees submit their leave requests to?"
+  ],
+  "tools_needed": [],
+  "clarifying_questions": [],
+  "ungrounded": [
+    {
+      "topic": "What is the process for submitting leave requests?",
+      "reason": "The provided evidence does not directly address the process for submitting leave requests."
+    },
+    {
+      "topic": "Who should employees submit their leave requests to?",
+      "reason": "The provided evidence does not directly address who employees should submit their leave requests to."
+    }
+  ]
+}

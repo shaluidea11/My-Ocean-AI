@@ -1,0 +1,22 @@
+{
+  "scope": "",
+  "audience": "General users",
+  "tone": "Clear and professional",
+  "must_answer": [
+    "What is the maximum number of classes a member can book per week?",
+    "How much is the late cancellation fee per class?",
+    "What are the gym hours on weekdays and weekends?",
+    "How many times can a guest visit the gym per month?",
+    "What are the membership plans available and their costs?"
+  ],
+  "must_refuse": [
+    "What are the rules for guests visiting the gym?",
+    "How do I cancel my gym membership?",
+    "What are the membership cancellation and freezing policies?",
+    "What are the gym rules for personal workout programs?",
+    "What are the membership plans and their benefits?"
+  ],
+  "tools_needed": [],
+  "clarifying_questions": [],
+  "ungrounded": []
+}

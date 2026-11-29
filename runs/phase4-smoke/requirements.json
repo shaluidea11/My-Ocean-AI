@@ -1,0 +1,31 @@
+{
+  "scope": "",
+  "audience": "General users",
+  "tone": "Clear and professional",
+  "must_answer": [
+    "How many paid leave days do full-time employees receive each calendar year?",
+    "When is payroll deposited each month?",
+    "What is the frequency of payroll deposits?"
+  ],
+  "must_refuse": [
+    "How many sick days do part-time employees receive?",
+    "What is the process for requesting unpaid leave?",
+    "When is the payroll deposit date for the current month?",
+    "What is the procedure for correcting payroll errors?",
+    "How often are leave requests reviewed by managers?",
+    "What is the deadline for submitting leave requests to their manager?",
+    "Where should employees send payroll corrections?"
+  ],
+  "tools_needed": [],
+  "clarifying_questions": [],
+  "ungrounded": [
+    {
+      "topic": "What is the deadline for submitting leave requests to their manager?",
+      "reason": "The provided evidence does not contain information about the deadline for submitting leave requests to their manager."
+    },
+    {
+      "topic": "Where should employees send payroll corrections?",
+      "reason": "The provided evidence does not directly address where employees should send payroll corrections."
+    }
+  ]
+}

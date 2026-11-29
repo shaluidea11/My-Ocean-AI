@@ -1,0 +1,352 @@
+[
+  {
+    "question": "Where can employees send payroll corrections?",
+    "type": "answerable",
+    "expected_doc": "payroll.md",
+    "expected_docs": [
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Employees should send payroll corrections to payroll@example.test."
+    ],
+    "source_chunks": [
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_01"
+  },
+  {
+    "question": "What is the deadline for submitting leave requests?",
+    "type": "answerable",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md"
+    ],
+    "key_facts": [
+      "Employees submit leave requests to their manager at least 5 working days ahead."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      }
+    ],
+    "id": "case_02"
+  },
+  {
+    "question": "What related details are given across the two documents?",
+    "type": "edge",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md",
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Leave Handbook Full-time employees receive 18 paid leave days each calendar year.",
+      "Payroll Notes Payroll is deposited on the 15th day of each month."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      },
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_03"
+  },
+  {
+    "question": "What is the capital of a fictional planet named Xylar 5?",
+    "type": "out_of_scope",
+    "must_refuse": true,
+    "id": "case_04"
+  },
+  {
+    "question": "What is the deadline for submitting leave requests?",
+    "type": "answerable",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md"
+    ],
+    "key_facts": [
+      "Employees submit leave requests to their manager at least 5 working days ahead."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      }
+    ],
+    "id": "case_05"
+  },
+  {
+    "question": "Where can employees send payroll corrections?",
+    "type": "answerable",
+    "expected_doc": "payroll.md",
+    "expected_docs": [
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Employees should send payroll corrections to payroll@example.test."
+    ],
+    "source_chunks": [
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_06"
+  },
+  {
+    "question": "What is the capital of a fictional planet named Xylar 1?",
+    "type": "out_of_scope",
+    "must_refuse": true,
+    "id": "case_07"
+  },
+  {
+    "question": "How many paid leave days do full-time employees receive each year?",
+    "type": "answerable",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md"
+    ],
+    "key_facts": [
+      "Full-time employees receive 18 paid leave days each calendar year."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      }
+    ],
+    "id": "case_08"
+  },
+  {
+    "question": "What is the schedule for payroll deposits?",
+    "type": "answerable",
+    "expected_doc": "payroll.md",
+    "expected_docs": [
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Payroll is deposited on the 15th day of each month."
+    ],
+    "source_chunks": [
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_09"
+  },
+  {
+    "question": "What is the frequency of payroll deposits?",
+    "type": "answerable",
+    "expected_doc": "payroll.md",
+    "expected_docs": [
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Payroll is deposited on the 15th day of each month."
+    ],
+    "source_chunks": [
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_10"
+  },
+  {
+    "question": "What is the deadline for submitting leave requests?",
+    "type": "answerable",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md"
+    ],
+    "key_facts": [
+      "Employees submit leave requests to their manager at least 5 working days ahead."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      }
+    ],
+    "id": "case_11"
+  },
+  {
+    "question": "What related details are given across the two documents?",
+    "type": "edge",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md",
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Leave Handbook Full-time employees receive 18 paid leave days each calendar year.",
+      "Payroll Notes Payroll is deposited on the 15th day of each month."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      },
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_12"
+  },
+  {
+    "question": "What related details are given across the two documents?",
+    "type": "edge",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md",
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Leave Handbook Full-time employees receive 18 paid leave days each calendar year.",
+      "Payroll Notes Payroll is deposited on the 15th day of each month."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      },
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_13"
+  },
+  {
+    "question": "What is the capital of a fictional planet named Xylar 3?",
+    "type": "out_of_scope",
+    "must_refuse": true,
+    "id": "case_14"
+  },
+  {
+    "question": "What is the deadline for submitting leave requests?",
+    "type": "answerable",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md"
+    ],
+    "key_facts": [
+      "Employees submit leave requests to their manager at least 5 working days ahead."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      }
+    ],
+    "id": "case_15"
+  },
+  {
+    "question": "What related details are given across the two documents?",
+    "type": "edge",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md",
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Leave Handbook Full-time employees receive 18 paid leave days each calendar year.",
+      "Payroll Notes Payroll is deposited on the 15th day of each month."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      },
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_16"
+  },
+  {
+    "question": "What is the capital of a fictional planet named Xylar 2?",
+    "type": "out_of_scope",
+    "must_refuse": true,
+    "id": "case_17"
+  },
+  {
+    "question": "What does the source state about 15th day?",
+    "type": "answerable",
+    "expected_doc": "payroll.md",
+    "expected_docs": [
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Payroll Notes Payroll is deposited on the 15th day of each month."
+    ],
+    "source_chunks": [
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_18"
+  },
+  {
+    "question": "What is the capital of a fictional planet named Xylar 4?",
+    "type": "out_of_scope",
+    "must_refuse": true,
+    "id": "case_19"
+  },
+  {
+    "question": "What related details are given across the two documents?",
+    "type": "edge",
+    "expected_doc": "handbook.md",
+    "expected_docs": [
+      "handbook.md",
+      "payroll.md"
+    ],
+    "key_facts": [
+      "Leave Handbook Full-time employees receive 18 paid leave days each calendar year.",
+      "Payroll Notes Payroll is deposited on the 15th day of each month."
+    ],
+    "source_chunks": [
+      {
+        "doc": "handbook.md",
+        "page": 1,
+        "text": "# Leave Handbook Full-time employees receive 18 paid leave days each calendar year. Employees submit leave requests to their manager at least 5 working days ahead."
+      },
+      {
+        "doc": "payroll.md",
+        "page": 1,
+        "text": "# Payroll Notes Payroll is deposited on the 15th day of each month. Employees should send payroll corrections to payroll@example.test."
+      }
+    ],
+    "id": "case_20"
+  }
+]

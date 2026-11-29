@@ -1,0 +1,93 @@
+[
+  {
+    "iteration": 1,
+    "category": "prompt_defect",
+    "change": "appended one prompt rule: Ensure all answers are directly supported by the provided context and include page references for factual claims, while addressing the specific queries related to delivery terms, expedited shipping, lead times, return authorizations, and restocking fees for a specific part.",
+    "reason": "The context was available but answer quality or format failed.",
+    "failures_addressed": [
+      "case_07",
+      "case_08",
+      "case_09",
+      "case_10",
+      "case_11",
+      "case_14",
+      "case_18",
+      "case_19"
+    ],
+    "score_before": 0.35,
+    "score_after": 0.6,
+    "reverted": false,
+    "category_failures_before": {
+      "retrieval_miss": 0,
+      "prompt_defect": 8,
+      "hallucination": 1,
+      "wrong_refusal": 4
+    },
+    "category_failures_after": {
+      "retrieval_miss": 0,
+      "prompt_defect": 7,
+      "hallucination": 1,
+      "wrong_refusal": 0
+    }
+  },
+  {
+    "iteration": 2,
+    "category": "prompt_defect",
+    "change": "appended one prompt rule: Ensure all answers are directly supported by the provided context and include page references for factual claims, while addressing the specific queries related to delivery terms, expedited shipping, lead times, return authorizations, and restocking fees for a specific part.",
+    "reason": "The context was available but answer quality or format failed.",
+    "failures_addressed": [
+      "case_06",
+      "case_07",
+      "case_08",
+      "case_11",
+      "case_14",
+      "case_18",
+      "case_19"
+    ],
+    "score_before": 0.6,
+    "score_after": 0.55,
+    "reverted": true,
+    "category_failures_before": {
+      "retrieval_miss": 0,
+      "prompt_defect": 7,
+      "hallucination": 1,
+      "wrong_refusal": 0
+    },
+    "category_failures_after": {
+      "retrieval_miss": 0,
+      "prompt_defect": 7,
+      "hallucination": 1,
+      "wrong_refusal": 0
+    }
+  },
+  {
+    "iteration": 3,
+    "category": "prompt_defect",
+    "change": "appended one prompt rule: Ensure all answers are directly supported by the provided context and include page references for factual claims, while addressing the specific queries related to delivery terms, expedited shipping, lead times, return authorizations, and restocking fees for a specific part.",
+    "reason": "The context was available but answer quality or format failed.",
+    "failures_addressed": [
+      "case_06",
+      "case_07",
+      "case_08",
+      "case_11",
+      "case_14",
+      "case_18",
+      "case_19"
+    ],
+    "score_before": 0.6,
+    "score_after": 0.55,
+    "reverted": true,
+    "category_failures_before": {
+      "retrieval_miss": 0,
+      "prompt_defect": 7,
+      "hallucination": 1,
+      "wrong_refusal": 0
+    },
+    "category_failures_after": {
+      "retrieval_miss": 0,
+      "prompt_defect": 7,
+      "hallucination": 1,
+      "wrong_refusal": 0
+    }
+  }
+]

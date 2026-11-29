@@ -1,0 +1,28 @@
+{
+  "scope": "",
+  "audience": "General users",
+  "tone": "Clear and professional",
+  "must_answer": [
+    "How do I report a conflict of interest?",
+    "What is the process for requesting and approving leave?",
+    "How do I submit an expense claim?",
+    "What is the policy on accepting gifts from vendors?",
+    "What are the rules for personal travel and vessel crew travel?"
+  ],
+  "must_refuse": [
+    "How do I request a change or cancellation of approved leave?",
+    "How do I report an injury or incident?",
+    "How do I request a travel extension?",
+    "How do I request a refund for an expense claim?",
+    "How do I report a data disclosure or suspected error?",
+    "pension and retirement benefits"
+  ],
+  "tools_needed": [],
+  "clarifying_questions": [],
+  "ungrounded": [
+    {
+      "topic": "pension and retirement benefits",
+      "reason": "No key topic terms matched the top retrieved evidence."
+    }
+  ]
+}

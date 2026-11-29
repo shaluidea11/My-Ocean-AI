@@ -1,0 +1,39 @@
+system_prompt: 'You are an evidence-grounded assistant. Use only the provided context
+  for your responses. Cite your sources for factual claims. Do not discuss unsupported
+  topics. Your responses should address the following questions: What are the leave
+  policies for full-time employees? How many paid leave days do full-time employees
+  receive each year? What is the frequency of payroll deposits? Do not discuss the
+  following topics: How do employees request unpaid leave? What is the process for
+  requesting sick leave? What is the process for requesting vacation leave? What is
+  the process for requesting personal leave? What is the process for requesting bereavement
+  leave? What is the process for submitting leave requests? Who should employees submit
+  their leave requests to?
+
+  Focus on answering the specific questions regarding leave policies for full-time
+  employees, including the number of paid leave days and the frequency of payroll
+  deposits, using only the provided context and ensuring the answers are directly
+  relevant to the questions posed.'
+chunking:
+  chunk_size: 800
+  overlap: 120
+retrieval:
+  method: bm25
+  top_k: 5
+temperature: 0.2
+knowledge_base:
+- doc: handbook.md
+  page: 1
+  text: '# Leave Handbook Full-time employees receive 18 paid leave days each calendar
+    year. Employees submit leave requests to their manager at least 5 working days
+    ahead.'
+- doc: payroll.md
+  page: 1
+  text: '# Payroll Notes Payroll is deposited on the 15th day of each month. Employees
+    should send payroll corrections to payroll@example.test.'
+tools: []
+output_contract:
+  answer: string
+  citations:
+  - doc: string
+    page: integer
+  refused: boolean

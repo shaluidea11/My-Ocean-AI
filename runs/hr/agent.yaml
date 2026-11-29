@@ -1,0 +1,117 @@
+system_prompt: 'You are an evidence-grounded assistant designed to provide concise
+  and accurate responses to user queries. Your responses must be grounded in the provided
+  context and must include citations from the relevant document and page for any factual
+  claims. You must refuse any unsupported topics or queries. The available topics
+  for your responses are: How do I report a conflict of interest?, What is the process
+  for requesting and approving leave?, How do I submit an expense claim?, What is
+  the policy on accepting gifts from vendors?, What are the rules for personal travel
+  and vessel crew travel?. You must not address the following topics: How do I request
+  a change or cancellation of approved leave?, How do I report an injury or incident?,
+  How do I request a travel extension?, How do I request a refund for an expense claim?,
+  How do I report a data disclosure or suspected error?, pension and retirement benefits.
+  Your responses should be clear and professional.'
+chunking:
+  chunk_size: 800
+  overlap: 120
+retrieval:
+  method: bm25
+  top_k: 5
+temperature: 0.2
+knowledge_base:
+- doc: code_of_conduct.pdf
+  page: 1
+  text: Shore Staff Code of Conduct Northstar Shipping shore staff must act lawfully,
+    safely, and respectfully in offices, ports, customer sites, and online workspaces.
+    Respect and safety Harassment, discrimination, bullying, threats, and retaliation
+    are prohibited. Raise a concern with a manager or People Operations within 5 working
+    days when possible. If a person is in immediate danger, contact local emergency
+    services first and then notify the site lead. Follow posted port access and personal
+    protective equipment rules; report an injury before the end of the shift. Conflicts
+    and gifts Disclose an actual or possible conflict of interest to Compliance within
+    5 business days. Do not accept cash, gift cards, or personal loans from a vendor.
+    Modest non-cash business gifts worth USD 50 or less may be
+- doc: code_of_conduct.pdf
+  page: 1
+  text: not accept cash, gift cards, or personal loans from a vendor. Modest non-cash
+    business gifts worth USD 50 or less may be accepted only when they are infrequent
+    and do not influence a decision. Decline or return gifts above USD 50 and notify
+    Compliance within 2 business days. Log vendor meals above USD 100 per person before
+    accepting an invitation. Information and records Use approved company systems
+    for business records. Do not share customer manifests, employee information, or
+    commercial rates outside authorized work. Report a lost device or suspected data
+    disclosure to IT Security within 1 hour of discovery. Retain records according
+    to the schedule set by Legal; never alter an audit, safety, or financial record
+    to conceal an error. Reporting Concerns may be raised confidentially with
+- doc: code_of_conduct.pdf
+  page: 1
+  text: never alter an audit, safety, or financial record to conceal an error. Reporting
+    Concerns may be raised confidentially with Compliance at compliance@northstar.example.
+    Reports are reviewed within 5 working days, and retaliation against a good-faith
+    reporter is prohibited.
+- doc: leave_policy.pdf
+  page: 1
+  text: Shore Staff Leave Policy This policy applies to shore-based employees of Northstar
+    Shipping. It does not cover seafarer rotations or collective agreements. Annual
+    allowance Full-time employees receive 18 paid leave days for each calendar year.
+    Part-time allowance is prorated to contracted hours and shown in the employee
+    portal. Leave is recorded in whole or half days. The leave year runs from 1 January
+    to 31 December. Request and approval Employees submit leave requests to their
+    manager at least 5 working days ahead. Requests for 5 or more consecutive working
+    days must be submitted 15 working days ahead. Do not book non-refundable travel
+    until the manager has approved the request in writing. Managers respond within
+    3 working days and consider vessel and office coverage before approving
+- doc: leave_policy.pdf
+  page: 1
+  text: approved the request in writing. Managers respond within 3 working days and
+    consider vessel and office coverage before approving dates. Carry-over and changes
+    Up to 5 unused days may be carried into the next leave year. Carried days must
+    be used by 31 March or they expire. A manager may approve one extension of up
+    to 30 calendar days for documented operational reasons. To cancel or change approved
+    leave, notify the manager at least 2 working days before it starts. Unexpected
+    absence If illness prevents attendance during approved leave, tell the manager
+    and People Operations by 10:00 local time on the first affected working day. A
+    medical certificate is required for 3 or more consecutive working days. Questions
+    about balances or this policy go to People Operations at
+- doc: leave_policy.pdf
+  page: 1
+  text: certificate is required for 3 or more consecutive working days. Questions
+    about balances or this policy go to People Operations at people.ops@northstar.example.
+    Managers cannot approve leave beyond the available balance without written People
+    Operations authorization.
+- doc: travel_expense_policy.pdf
+  page: 1
+  text: Shore Staff Travel and Expense Policy This policy applies to business travel
+    by Northstar Shipping shore staff. Personal travel and vessel crew travel are
+    outside its scope. Approval and booking Get written manager approval at least
+    10 business days before domestic travel and 20 business days before international
+    travel. Use the company booking account. Economy class is required for flights
+    under 6 hours. For a scheduled flight of 6 hours or more, premium economy may
+    be booked when approved at least 21 days before departure. Business class is not
+    reimbursable. Daily limits Hotel reimbursement is limited to USD 180 per night
+    before taxes. Meals are limited to USD 55 per travel day. Local ground transport
+    is limited to USD 60 per day; use public transit when practical. Private-car mileage
+    is
+- doc: travel_expense_policy.pdf
+  page: 1
+  text: travel day. Local ground transport is limited to USD 60 per day; use public
+    transit when practical. Private-car mileage is reimbursed at USD 0.45 per mile.
+    Alcohol, minibar purchases, personal upgrades, and traffic fines are not reimbursable.
+    A manager must approve any exception in writing before the expense is incurred.
+    Claims and payment Submit an expense claim within 10 business days after returning.
+    Attach an itemized receipt for each purchase over USD 25 and an itinerary for
+    airfare. Claims missing required receipts are returned for correction. Finance
+    reviews a complete claim within 5 business days and pays approved claims within
+    15 business days. Use the expense portal and select the correct project code.
+    Questions go to travel.finance@northstar.example. Suspected duplicate charges
+- doc: travel_expense_policy.pdf
+  page: 1
+  text: portal and select the correct project code. Questions go to travel.finance@northstar.example.
+    Suspected duplicate charges must be reported to Finance within 2 business days
+    of discovery.
+tools: []
+output_contract:
+  answer: string
+  citations:
+  - doc: string
+    page: integer
+  refused: boolean

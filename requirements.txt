@@ -1,0 +1,9 @@
+requests
+pydantic
+pyyaml
+rich
+pypdf
+rank_bm25
+scikit-learn
+pytest
+fpdf2

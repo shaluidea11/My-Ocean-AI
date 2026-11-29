@@ -1,0 +1,1 @@
+An assistant that helps the procurement team find spare parts, compare supplier prices and delivery terms, and check live stock levels.

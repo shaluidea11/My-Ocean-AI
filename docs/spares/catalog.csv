@@ -1,0 +1,101 @@
+part_no,description,category,unit_price,lead_time_days,supplier
+PUMP-001,"Marine bilge pump, size 10 mm",Pumps,665.00,12,Northstar Marine Supply
+PUMP-002,"Marine cooling-water pump, size 10 mm",Pumps,623.87,26,Northstar Marine Supply
+PUMP-003,"Marine fuel transfer pump, size 15 mm",Pumps,939.04,5,Bluewater Components
+PUMP-004,"Marine seal kit, size 15 mm",Pumps,157.52,15,Northstar Marine Supply
+PUMP-005,"Marine bilge pump, size 25 mm",Pumps,923.59,22,Northstar Marine Supply
+PUMP-006,"Marine cooling-water pump, size 15 mm",Pumps,915.96,3,Northstar Marine Supply
+PUMP-007,"Marine fuel transfer pump, size 25 mm",Pumps,1046.45,4,Northstar Marine Supply
+PUMP-008,"Marine seal kit, size 30 mm",Pumps,681.44,19,Northstar Marine Supply
+PUMP-009,"Marine bilge pump, size 25 mm",Pumps,975.95,12,Northstar Marine Supply
+PUMP-010,"Marine cooling-water pump, size 30 mm",Pumps,382.41,21,Northstar Marine Supply
+PUMP-011,"Marine fuel transfer pump, size 20 mm",Pumps,732.24,16,Northstar Marine Supply
+PUMP-012,"Marine seal kit, size 30 mm",Pumps,901.92,3,Northstar Marine Supply
+PUMP-013,"Marine bilge pump, size 25 mm",Pumps,542.48,24,Northstar Marine Supply
+PUMP-014,"Marine cooling-water pump, size 25 mm",Pumps,1082.93,11,Bluewater Components
+PUMP-015,"Marine fuel transfer pump, size 10 mm",Pumps,1003.32,4,Bluewater Components
+PUMP-016,"Marine seal kit, size 20 mm",Pumps,893.38,9,Northstar Marine Supply
+PUMP-017,"Marine bilge pump, size 30 mm",Pumps,701.74,24,Bluewater Components
+PUMP-018,"Marine cooling-water pump, size 25 mm",Pumps,332.83,9,Bluewater Components
+PUMP-019,"Marine fuel transfer pump, size 15 mm",Pumps,355.07,24,Northstar Marine Supply
+PUMP-020,"Marine seal kit, size 25 mm",Pumps,1234.18,26,Bluewater Components
+VALVE-001,"Marine gate valve, size 15 mm",Valves,451.51,7,Bluewater Components
+VALVE-002,"Marine check valve, size 15 mm",Valves,559.03,9,Northstar Marine Supply
+VALVE-003,"Marine pressure relief valve, size 25 mm",Valves,233.16,20,Bluewater Components
+VALVE-004,"Marine butterfly valve, size 15 mm",Valves,217.60,13,Bluewater Components
+VALVE-005,"Marine gate valve, size 30 mm",Valves,285.62,18,Bluewater Components
+VALVE-006,"Marine check valve, size 15 mm",Valves,148.25,12,Bluewater Components
+VALVE-007,"Marine pressure relief valve, size 20 mm",Valves,470.58,7,Northstar Marine Supply
+VALVE-008,"Marine butterfly valve, size 20 mm",Valves,472.91,14,Northstar Marine Supply
+VALVE-009,"Marine gate valve, size 25 mm",Valves,337.63,5,Northstar Marine Supply
+VALVE-010,"Marine check valve, size 10 mm",Valves,475.36,10,Bluewater Components
+VALVE-011,"Marine pressure relief valve, size 20 mm",Valves,493.34,22,Bluewater Components
+VALVE-012,"Marine butterfly valve, size 30 mm",Valves,542.38,12,Bluewater Components
+VALVE-013,"Marine gate valve, size 20 mm",Valves,394.85,11,Bluewater Components
+VALVE-014,"Marine check valve, size 25 mm",Valves,223.15,12,Bluewater Components
+VALVE-015,"Marine pressure relief valve, size 30 mm",Valves,113.95,3,Northstar Marine Supply
+VALVE-016,"Marine butterfly valve, size 15 mm",Valves,323.04,16,Northstar Marine Supply
+VALVE-017,"Marine gate valve, size 20 mm",Valves,594.16,15,Northstar Marine Supply
+VALVE-018,"Marine check valve, size 20 mm",Valves,307.50,22,Bluewater Components
+VALVE-019,"Marine pressure relief valve, size 25 mm",Valves,317.60,21,Bluewater Components
+VALVE-020,"Marine butterfly valve, size 15 mm",Valves,28.02,21,Northstar Marine Supply
+SEAL-001,"Marine shaft seal, size 15 mm",Seals,121.31,16,Northstar Marine Supply
+SEAL-002,"Marine gasket set, size 30 mm",Seals,5.19,17,Bluewater Components
+SEAL-003,"Marine O-ring kit, size 30 mm",Seals,61.69,2,Bluewater Components
+SEAL-004,"Marine mechanical seal, size 30 mm",Seals,237.49,13,Bluewater Components
+SEAL-005,"Marine shaft seal, size 15 mm",Seals,390.98,10,Northstar Marine Supply
+SEAL-006,"Marine gasket set, size 15 mm",Seals,222.80,2,Northstar Marine Supply
+SEAL-007,"Marine O-ring kit, size 30 mm",Seals,163.58,16,Northstar Marine Supply
+SEAL-008,"Marine mechanical seal, size 30 mm",Seals,386.07,14,Bluewater Components
+SEAL-009,"Marine shaft seal, size 30 mm",Seals,324.30,3,Northstar Marine Supply
+SEAL-010,"Marine gasket set, size 30 mm",Seals,165.11,10,Bluewater Components
+SEAL-011,"Marine O-ring kit, size 15 mm",Seals,404.58,4,Northstar Marine Supply
+SEAL-012,"Marine mechanical seal, size 10 mm",Seals,39.77,3,Northstar Marine Supply
+SEAL-013,"Marine shaft seal, size 20 mm",Seals,234.99,5,Bluewater Components
+SEAL-014,"Marine gasket set, size 30 mm",Seals,53.82,6,Bluewater Components
+SEAL-015,"Marine O-ring kit, size 20 mm",Seals,415.00,3,Northstar Marine Supply
+SEAL-016,"Marine mechanical seal, size 25 mm",Seals,178.58,12,Bluewater Components
+SEAL-017,"Marine shaft seal, size 20 mm",Seals,328.09,8,Bluewater Components
+SEAL-018,"Marine gasket set, size 30 mm",Seals,95.15,8,Northstar Marine Supply
+SEAL-019,"Marine O-ring kit, size 15 mm",Seals,201.61,6,Northstar Marine Supply
+SEAL-020,"Marine mechanical seal, size 10 mm",Seals,372.01,9,Bluewater Components
+ELEC-001,"Marine starter relay, size 15 mm",Electrical,33.19,27,Bluewater Components
+ELEC-002,"Marine deck light, size 10 mm",Electrical,113.80,9,Bluewater Components
+ELEC-003,"Marine junction box, size 10 mm",Electrical,887.47,19,Northstar Marine Supply
+ELEC-004,"Marine cable gland, size 30 mm",Electrical,532.39,11,Bluewater Components
+ELEC-005,"Marine starter relay, size 20 mm",Electrical,397.21,8,Northstar Marine Supply
+ELEC-006,"Marine deck light, size 15 mm",Electrical,63.66,6,Bluewater Components
+ELEC-007,"Marine junction box, size 15 mm",Electrical,281.02,21,Bluewater Components
+ELEC-008,"Marine cable gland, size 30 mm",Electrical,293.33,13,Northstar Marine Supply
+ELEC-009,"Marine starter relay, size 30 mm",Electrical,616.07,5,Bluewater Components
+ELEC-010,"Marine deck light, size 25 mm",Electrical,258.15,18,Bluewater Components
+ELEC-011,"Marine junction box, size 20 mm",Electrical,347.57,30,Bluewater Components
+ELEC-012,"Marine cable gland, size 10 mm",Electrical,362.32,15,Northstar Marine Supply
+ELEC-013,"Marine starter relay, size 25 mm",Electrical,386.42,7,Northstar Marine Supply
+ELEC-014,"Marine deck light, size 25 mm",Electrical,569.61,19,Northstar Marine Supply
+ELEC-015,"Marine junction box, size 20 mm",Electrical,590.38,21,Bluewater Components
+ELEC-016,"Marine cable gland, size 15 mm",Electrical,222.29,20,Bluewater Components
+ELEC-017,"Marine starter relay, size 20 mm",Electrical,807.47,9,Northstar Marine Supply
+ELEC-018,"Marine deck light, size 25 mm",Electrical,655.38,12,Bluewater Components
+ELEC-019,"Marine junction box, size 15 mm",Electrical,331.35,9,Bluewater Components
+ELEC-020,"Marine cable gland, size 20 mm",Electrical,470.02,4,Northstar Marine Supply
+FILTER-001,"Marine fuel filter, size 15 mm",Filtration,65.71,15,Bluewater Components
+FILTER-002,"Marine oil filter, size 10 mm",Filtration,71.29,7,Bluewater Components
+FILTER-003,"Marine water separator, size 30 mm",Filtration,138.07,10,Northstar Marine Supply
+FILTER-004,"Marine filter element, size 25 mm",Filtration,301.27,16,Northstar Marine Supply
+FILTER-005,"Marine fuel filter, size 15 mm",Filtration,211.81,10,Northstar Marine Supply
+FILTER-006,"Marine oil filter, size 25 mm",Filtration,194.30,8,Bluewater Components
+FILTER-007,"Marine water separator, size 30 mm",Filtration,112.38,10,Northstar Marine Supply
+FILTER-008,"Marine filter element, size 25 mm",Filtration,94.40,6,Bluewater Components
+FILTER-009,"Marine fuel filter, size 30 mm",Filtration,75.89,18,Bluewater Components
+FILTER-010,"Marine oil filter, size 15 mm",Filtration,14.14,3,Bluewater Components
+FILTER-011,"Marine water separator, size 30 mm",Filtration,88.07,3,Bluewater Components
+FILTER-012,"Marine filter element, size 15 mm",Filtration,107.16,10,Bluewater Components
+FILTER-013,"Marine fuel filter, size 15 mm",Filtration,248.93,13,Bluewater Components
+FILTER-014,"Marine oil filter, size 25 mm",Filtration,198.06,20,Bluewater Components
+FILTER-015,"Marine water separator, size 10 mm",Filtration,156.17,19,Northstar Marine Supply
+FILTER-016,"Marine filter element, size 20 mm",Filtration,63.77,4,Bluewater Components
+FILTER-017,"Marine fuel filter, size 15 mm",Filtration,46.24,9,Northstar Marine Supply
+FILTER-018,"Marine oil filter, size 20 mm",Filtration,306.61,10,Northstar Marine Supply
+FILTER-019,"Marine water separator, size 30 mm",Filtration,207.94,8,Northstar Marine Supply
+FILTER-020,"Marine filter element, size 30 mm",Filtration,241.14,16,Bluewater Components

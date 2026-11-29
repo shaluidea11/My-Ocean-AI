@@ -1,0 +1,379 @@
+system_prompt: 'You are an evidence-grounded assistant designed to provide answers
+  based on the context provided. Ensure all responses are grounded in the context
+  and include relevant citations. Do not discuss topics not mentioned in the context.
+  Your responses should address the following queries: How can I check the delivery
+  terms for a specific part? How do I request expedited shipping for a part? What
+  is the lead time for a specific part from order acceptance to dispatch? How do I
+  obtain a return authorization for a defective part? What is the restocking fee for
+  approved non-defective returns? Do not provide information on contacting Bluewater
+  Components or Northstar Marine Supply. Do not discuss live stock levels as no relevant
+  context was found. Your answers must be supported by the provided context and include
+  page references for factual claims.
+
+  Ensure all answers are directly supported by the provided context and include page
+  references for factual claims, while addressing the specific queries related to
+  delivery terms, expedited shipping, lead times, return authorizations, and restocking
+  fees for a specific part.'
+chunking:
+  chunk_size: 800
+  overlap: 120
+retrieval:
+  method: bm25
+  top_k: 5
+temperature: 0.2
+knowledge_base:
+- doc: bluewater_delivery_warranty.pdf
+  page: 1
+  text: Bluewater Components - Delivery and Warranty This document states standard
+    delivery and warranty terms for catalogue orders from Bluewater Components. All
+    times are business days unless stated otherwise. Dispatch and freight Orders accepted
+    before 14:00 US Eastern Time enter processing that business day; later orders
+    enter processing the next business day. The catalogue's lead_time_days value is
+    an estimate from order acceptance to dispatch and is not a delivery guarantee.
+    Transit is normally 2 to 5 business days after dispatch in the contiguous United
+    States. Standard freight is USD 25 per order below USD 500. Freight is waived
+    for orders of USD 500 or more before tax. Expedited service, when available, costs
+    an additional USD 80 and must be requested before the order is accepted.
+- doc: bluewater_delivery_warranty.pdf
+  page: 1
+  text: before tax. Expedited service, when available, costs an additional USD 80
+    and must be requested before the order is accepted. Customers must report visible
+    shipping damage within 2 business days of delivery and retain the packaging for
+    inspection. Warranty New parts carry a 12-month limited warranty beginning on
+    the delivery date. Within 5 business days of a claim, Bluewater will acknowledge
+    receipt and provide return instructions. The supplier will repair, replace, or
+    refund a part confirmed to have a manufacturing defect. The warranty excludes
+    normal wear, incorrect installation, corrosion from improper storage, and unauthorized
+    modification. Labor, vessel downtime, and consequential losses are not covered.
+    Returns and support Obtain a return authorization before shipping any item.
+- doc: bluewater_delivery_warranty.pdf
+  page: 1
+  text: downtime, and consequential losses are not covered. Returns and support Obtain
+    a return authorization before shipping any item. Approved non-defective returns
+    are accepted within 10 calendar days in unopened packaging and carry a 15% restocking
+    fee. Contact service@bluewater.example with the part number, order number, and
+    photographs for damage or warranty claims. Availability Contact Bluewater before
+    placing any time-critical order to confirm whether the requested part can meet
+    the required dispatch date.
+- doc: catalog.csv
+  page: 1
+  text: 'part_no: PUMP-001, description: Marine bilge pump, size 10 mm, category:
+    Pumps, unit_price: 665.00, lead_time_days: 12, supplier: Northstar Marine Supply
+    part_no: PUMP-002, description: Marine cooling-water pump, size 10 mm, category:
+    Pumps, unit_price: 623.87, lead_time_days: 26, supplier: Northstar Marine Supply
+    part_no: PUMP-003, description: Marine fuel transfer pump, size 15 mm, category:
+    Pumps, unit_price: 939.04, lead_time_days: 5, supplier: Bluewater Components part_no:
+    PUMP-004, description: Marine seal kit, size 15 mm, category: Pumps, unit_price:
+    157.52, lead_time_days: 15, supplier: Northstar Marine Supply part_no: PUMP-005,
+    description: Marine bilge pump, size 25 mm, category: Pumps, unit_price: 923.59,
+    lead_time_days: 22, supplier: Northstar Marine Supply part_no: PUMP-006,'
+- doc: catalog.csv
+  page: 1
+  text: 'size 25 mm, category: Pumps, unit_price: 923.59, lead_time_days: 22, supplier:
+    Northstar Marine Supply part_no: PUMP-006, description: Marine cooling-water pump,
+    size 15 mm, category: Pumps, unit_price: 915.96, lead_time_days: 3, supplier:
+    Northstar Marine Supply part_no: PUMP-007, description: Marine fuel transfer pump,
+    size 25 mm, category: Pumps, unit_price: 1046.45, lead_time_days: 4, supplier:
+    Northstar Marine Supply part_no: PUMP-008, description: Marine seal kit, size
+    30 mm, category: Pumps, unit_price: 681.44, lead_time_days: 19, supplier: Northstar
+    Marine Supply part_no: PUMP-009, description: Marine bilge pump, size 25 mm, category:
+    Pumps, unit_price: 975.95, lead_time_days: 12, supplier: Northstar Marine Supply
+    part_no: PUMP-010, description: Marine cooling-water pump, size 30'
+- doc: catalog.csv
+  page: 1
+  text: 'lead_time_days: 12, supplier: Northstar Marine Supply part_no: PUMP-010,
+    description: Marine cooling-water pump, size 30 mm, category: Pumps, unit_price:
+    382.41, lead_time_days: 21, supplier: Northstar Marine Supply part_no: PUMP-011,
+    description: Marine fuel transfer pump, size 20 mm, category: Pumps, unit_price:
+    732.24, lead_time_days: 16, supplier: Northstar Marine Supply part_no: PUMP-012,
+    description: Marine seal kit, size 30 mm, category: Pumps, unit_price: 901.92,
+    lead_time_days: 3, supplier: Northstar Marine Supply part_no: PUMP-013, description:
+    Marine bilge pump, size 25 mm, category: Pumps, unit_price: 542.48, lead_time_days:
+    24, supplier: Northstar Marine Supply part_no: PUMP-014, description: Marine cooling-water
+    pump, size 25 mm, category: Pumps, unit_price: 1082.93,'
+- doc: catalog.csv
+  page: 1
+  text: 'Marine Supply part_no: PUMP-014, description: Marine cooling-water pump,
+    size 25 mm, category: Pumps, unit_price: 1082.93, lead_time_days: 11, supplier:
+    Bluewater Components part_no: PUMP-015, description: Marine fuel transfer pump,
+    size 10 mm, category: Pumps, unit_price: 1003.32, lead_time_days: 4, supplier:
+    Bluewater Components part_no: PUMP-016, description: Marine seal kit, size 20
+    mm, category: Pumps, unit_price: 893.38, lead_time_days: 9, supplier: Northstar
+    Marine Supply part_no: PUMP-017, description: Marine bilge pump, size 30 mm, category:
+    Pumps, unit_price: 701.74, lead_time_days: 24, supplier: Bluewater Components
+    part_no: PUMP-018, description: Marine cooling-water pump, size 25 mm, category:
+    Pumps, unit_price: 332.83, lead_time_days: 9, supplier: Bluewater Components'
+- doc: catalog.csv
+  page: 1
+  text: 'Marine cooling-water pump, size 25 mm, category: Pumps, unit_price: 332.83,
+    lead_time_days: 9, supplier: Bluewater Components part_no: PUMP-019, description:
+    Marine fuel transfer pump, size 15 mm, category: Pumps, unit_price: 355.07, lead_time_days:
+    24, supplier: Northstar Marine Supply part_no: PUMP-020, description: Marine seal
+    kit, size 25 mm, category: Pumps, unit_price: 1234.18, lead_time_days: 26, supplier:
+    Bluewater Components part_no: VALVE-001, description: Marine gate valve, size
+    15 mm, category: Valves, unit_price: 451.51, lead_time_days: 7, supplier: Bluewater
+    Components part_no: VALVE-002, description: Marine check valve, size 15 mm, category:
+    Valves, unit_price: 559.03, lead_time_days: 9, supplier: Northstar Marine Supply
+    part_no: VALVE-003, description: Marine pressure'
+- doc: catalog.csv
+  page: 1
+  text: 'unit_price: 559.03, lead_time_days: 9, supplier: Northstar Marine Supply
+    part_no: VALVE-003, description: Marine pressure relief valve, size 25 mm, category:
+    Valves, unit_price: 233.16, lead_time_days: 20, supplier: Bluewater Components
+    part_no: VALVE-004, description: Marine butterfly valve, size 15 mm, category:
+    Valves, unit_price: 217.60, lead_time_days: 13, supplier: Bluewater Components
+    part_no: VALVE-005, description: Marine gate valve, size 30 mm, category: Valves,
+    unit_price: 285.62, lead_time_days: 18, supplier: Bluewater Components part_no:
+    VALVE-006, description: Marine check valve, size 15 mm, category: Valves, unit_price:
+    148.25, lead_time_days: 12, supplier: Bluewater Components part_no: VALVE-007,
+    description: Marine pressure relief valve, size 20 mm, category: Valves,'
+- doc: catalog.csv
+  page: 1
+  text: 'supplier: Bluewater Components part_no: VALVE-007, description: Marine pressure
+    relief valve, size 20 mm, category: Valves, unit_price: 470.58, lead_time_days:
+    7, supplier: Northstar Marine Supply part_no: VALVE-008, description: Marine butterfly
+    valve, size 20 mm, category: Valves, unit_price: 472.91, lead_time_days: 14, supplier:
+    Northstar Marine Supply part_no: VALVE-009, description: Marine gate valve, size
+    25 mm, category: Valves, unit_price: 337.63, lead_time_days: 5, supplier: Northstar
+    Marine Supply part_no: VALVE-010, description: Marine check valve, size 10 mm,
+    category: Valves, unit_price: 475.36, lead_time_days: 10, supplier: Bluewater
+    Components part_no: VALVE-011, description: Marine pressure relief valve, size
+    20 mm, category: Valves, unit_price: 493.34, lead_time_days: 22,'
+- doc: catalog.csv
+  page: 1
+  text: 'VALVE-011, description: Marine pressure relief valve, size 20 mm, category:
+    Valves, unit_price: 493.34, lead_time_days: 22, supplier: Bluewater Components
+    part_no: VALVE-012, description: Marine butterfly valve, size 30 mm, category:
+    Valves, unit_price: 542.38, lead_time_days: 12, supplier: Bluewater Components
+    part_no: VALVE-013, description: Marine gate valve, size 20 mm, category: Valves,
+    unit_price: 394.85, lead_time_days: 11, supplier: Bluewater Components part_no:
+    VALVE-014, description: Marine check valve, size 25 mm, category: Valves, unit_price:
+    223.15, lead_time_days: 12, supplier: Bluewater Components part_no: VALVE-015,
+    description: Marine pressure relief valve, size 30 mm, category: Valves, unit_price:
+    113.95, lead_time_days: 3, supplier: Northstar Marine Supply part_no:'
+- doc: catalog.csv
+  page: 1
+  text: 'relief valve, size 30 mm, category: Valves, unit_price: 113.95, lead_time_days:
+    3, supplier: Northstar Marine Supply part_no: VALVE-016, description: Marine butterfly
+    valve, size 15 mm, category: Valves, unit_price: 323.04, lead_time_days: 16, supplier:
+    Northstar Marine Supply part_no: VALVE-017, description: Marine gate valve, size
+    20 mm, category: Valves, unit_price: 594.16, lead_time_days: 15, supplier: Northstar
+    Marine Supply part_no: VALVE-018, description: Marine check valve, size 20 mm,
+    category: Valves, unit_price: 307.50, lead_time_days: 22, supplier: Bluewater
+    Components part_no: VALVE-019, description: Marine pressure relief valve, size
+    25 mm, category: Valves, unit_price: 317.60, lead_time_days: 21, supplier: Bluewater
+    Components part_no: VALVE-020, description: Marine'
+- doc: catalog.csv
+  page: 1
+  text: 'category: Valves, unit_price: 317.60, lead_time_days: 21, supplier: Bluewater
+    Components part_no: VALVE-020, description: Marine butterfly valve, size 15 mm,
+    category: Valves, unit_price: 28.02, lead_time_days: 21, supplier: Northstar Marine
+    Supply part_no: SEAL-001, description: Marine shaft seal, size 15 mm, category:
+    Seals, unit_price: 121.31, lead_time_days: 16, supplier: Northstar Marine Supply
+    part_no: SEAL-002, description: Marine gasket set, size 30 mm, category: Seals,
+    unit_price: 5.19, lead_time_days: 17, supplier: Bluewater Components part_no:
+    SEAL-003, description: Marine O-ring kit, size 30 mm, category: Seals, unit_price:
+    61.69, lead_time_days: 2, supplier: Bluewater Components part_no: SEAL-004, description:
+    Marine mechanical seal, size 30 mm, category: Seals, unit_price:'
+- doc: catalog.csv
+  page: 1
+  text: 'supplier: Bluewater Components part_no: SEAL-004, description: Marine mechanical
+    seal, size 30 mm, category: Seals, unit_price: 237.49, lead_time_days: 13, supplier:
+    Bluewater Components part_no: SEAL-005, description: Marine shaft seal, size 15
+    mm, category: Seals, unit_price: 390.98, lead_time_days: 10, supplier: Northstar
+    Marine Supply part_no: SEAL-006, description: Marine gasket set, size 15 mm, category:
+    Seals, unit_price: 222.80, lead_time_days: 2, supplier: Northstar Marine Supply
+    part_no: SEAL-007, description: Marine O-ring kit, size 30 mm, category: Seals,
+    unit_price: 163.58, lead_time_days: 16, supplier: Northstar Marine Supply part_no:
+    SEAL-008, description: Marine mechanical seal, size 30 mm, category: Seals, unit_price:
+    386.07, lead_time_days: 14, supplier: Bluewater'
+- doc: catalog.csv
+  page: 1
+  text: 'description: Marine mechanical seal, size 30 mm, category: Seals, unit_price:
+    386.07, lead_time_days: 14, supplier: Bluewater Components part_no: SEAL-009,
+    description: Marine shaft seal, size 30 mm, category: Seals, unit_price: 324.30,
+    lead_time_days: 3, supplier: Northstar Marine Supply part_no: SEAL-010, description:
+    Marine gasket set, size 30 mm, category: Seals, unit_price: 165.11, lead_time_days:
+    10, supplier: Bluewater Components part_no: SEAL-011, description: Marine O-ring
+    kit, size 15 mm, category: Seals, unit_price: 404.58, lead_time_days: 4, supplier:
+    Northstar Marine Supply part_no: SEAL-012, description: Marine mechanical seal,
+    size 10 mm, category: Seals, unit_price: 39.77, lead_time_days: 3, supplier: Northstar
+    Marine Supply part_no: SEAL-013, description: Marine shaft'
+- doc: catalog.csv
+  page: 1
+  text: 'Seals, unit_price: 39.77, lead_time_days: 3, supplier: Northstar Marine Supply
+    part_no: SEAL-013, description: Marine shaft seal, size 20 mm, category: Seals,
+    unit_price: 234.99, lead_time_days: 5, supplier: Bluewater Components part_no:
+    SEAL-014, description: Marine gasket set, size 30 mm, category: Seals, unit_price:
+    53.82, lead_time_days: 6, supplier: Bluewater Components part_no: SEAL-015, description:
+    Marine O-ring kit, size 20 mm, category: Seals, unit_price: 415.00, lead_time_days:
+    3, supplier: Northstar Marine Supply part_no: SEAL-016, description: Marine mechanical
+    seal, size 25 mm, category: Seals, unit_price: 178.58, lead_time_days: 12, supplier:
+    Bluewater Components part_no: SEAL-017, description: Marine shaft seal, size 20
+    mm, category: Seals, unit_price: 328.09,'
+- doc: catalog.csv
+  page: 1
+  text: 'Bluewater Components part_no: SEAL-017, description: Marine shaft seal, size
+    20 mm, category: Seals, unit_price: 328.09, lead_time_days: 8, supplier: Bluewater
+    Components part_no: SEAL-018, description: Marine gasket set, size 30 mm, category:
+    Seals, unit_price: 95.15, lead_time_days: 8, supplier: Northstar Marine Supply
+    part_no: SEAL-019, description: Marine O-ring kit, size 15 mm, category: Seals,
+    unit_price: 201.61, lead_time_days: 6, supplier: Northstar Marine Supply part_no:
+    SEAL-020, description: Marine mechanical seal, size 10 mm, category: Seals, unit_price:
+    372.01, lead_time_days: 9, supplier: Bluewater Components part_no: ELEC-001, description:
+    Marine starter relay, size 15 mm, category: Electrical, unit_price: 33.19, lead_time_days:
+    27, supplier: Bluewater Components part_no:'
+- doc: catalog.csv
+  page: 1
+  text: 'starter relay, size 15 mm, category: Electrical, unit_price: 33.19, lead_time_days:
+    27, supplier: Bluewater Components part_no: ELEC-002, description: Marine deck
+    light, size 10 mm, category: Electrical, unit_price: 113.80, lead_time_days: 9,
+    supplier: Bluewater Components part_no: ELEC-003, description: Marine junction
+    box, size 10 mm, category: Electrical, unit_price: 887.47, lead_time_days: 19,
+    supplier: Northstar Marine Supply part_no: ELEC-004, description: Marine cable
+    gland, size 30 mm, category: Electrical, unit_price: 532.39, lead_time_days: 11,
+    supplier: Bluewater Components part_no: ELEC-005, description: Marine starter
+    relay, size 20 mm, category: Electrical, unit_price: 397.21, lead_time_days: 8,
+    supplier: Northstar Marine Supply part_no: ELEC-006, description: Marine deck'
+- doc: catalog.csv
+  page: 1
+  text: 'Electrical, unit_price: 397.21, lead_time_days: 8, supplier: Northstar Marine
+    Supply part_no: ELEC-006, description: Marine deck light, size 15 mm, category:
+    Electrical, unit_price: 63.66, lead_time_days: 6, supplier: Bluewater Components
+    part_no: ELEC-007, description: Marine junction box, size 15 mm, category: Electrical,
+    unit_price: 281.02, lead_time_days: 21, supplier: Bluewater Components part_no:
+    ELEC-008, description: Marine cable gland, size 30 mm, category: Electrical, unit_price:
+    293.33, lead_time_days: 13, supplier: Northstar Marine Supply part_no: ELEC-009,
+    description: Marine starter relay, size 30 mm, category: Electrical, unit_price:
+    616.07, lead_time_days: 5, supplier: Bluewater Components part_no: ELEC-010, description:
+    Marine deck light, size 25 mm, category: Electrical,'
+- doc: catalog.csv
+  page: 1
+  text: 'lead_time_days: 5, supplier: Bluewater Components part_no: ELEC-010, description:
+    Marine deck light, size 25 mm, category: Electrical, unit_price: 258.15, lead_time_days:
+    18, supplier: Bluewater Components part_no: ELEC-011, description: Marine junction
+    box, size 20 mm, category: Electrical, unit_price: 347.57, lead_time_days: 30,
+    supplier: Bluewater Components part_no: ELEC-012, description: Marine cable gland,
+    size 10 mm, category: Electrical, unit_price: 362.32, lead_time_days: 15, supplier:
+    Northstar Marine Supply part_no: ELEC-013, description: Marine starter relay,
+    size 25 mm, category: Electrical, unit_price: 386.42, lead_time_days: 7, supplier:
+    Northstar Marine Supply part_no: ELEC-014, description: Marine deck light, size
+    25 mm, category: Electrical, unit_price: 569.61,'
+- doc: catalog.csv
+  page: 1
+  text: 'Northstar Marine Supply part_no: ELEC-014, description: Marine deck light,
+    size 25 mm, category: Electrical, unit_price: 569.61, lead_time_days: 19, supplier:
+    Northstar Marine Supply part_no: ELEC-015, description: Marine junction box, size
+    20 mm, category: Electrical, unit_price: 590.38, lead_time_days: 21, supplier:
+    Bluewater Components part_no: ELEC-016, description: Marine cable gland, size
+    15 mm, category: Electrical, unit_price: 222.29, lead_time_days: 20, supplier:
+    Bluewater Components part_no: ELEC-017, description: Marine starter relay, size
+    20 mm, category: Electrical, unit_price: 807.47, lead_time_days: 9, supplier:
+    Northstar Marine Supply part_no: ELEC-018, description: Marine deck light, size
+    25 mm, category: Electrical, unit_price: 655.38, lead_time_days: 12, supplier:'
+- doc: catalog.csv
+  page: 1
+  text: 'ELEC-018, description: Marine deck light, size 25 mm, category: Electrical,
+    unit_price: 655.38, lead_time_days: 12, supplier: Bluewater Components part_no:
+    ELEC-019, description: Marine junction box, size 15 mm, category: Electrical,
+    unit_price: 331.35, lead_time_days: 9, supplier: Bluewater Components part_no:
+    ELEC-020, description: Marine cable gland, size 20 mm, category: Electrical, unit_price:
+    470.02, lead_time_days: 4, supplier: Northstar Marine Supply part_no: FILTER-001,
+    description: Marine fuel filter, size 15 mm, category: Filtration, unit_price:
+    65.71, lead_time_days: 15, supplier: Bluewater Components part_no: FILTER-002,
+    description: Marine oil filter, size 10 mm, category: Filtration, unit_price:
+    71.29, lead_time_days: 7, supplier: Bluewater Components part_no: FILTER-003,'
+- doc: catalog.csv
+  page: 1
+  text: 'size 10 mm, category: Filtration, unit_price: 71.29, lead_time_days: 7, supplier:
+    Bluewater Components part_no: FILTER-003, description: Marine water separator,
+    size 30 mm, category: Filtration, unit_price: 138.07, lead_time_days: 10, supplier:
+    Northstar Marine Supply part_no: FILTER-004, description: Marine filter element,
+    size 25 mm, category: Filtration, unit_price: 301.27, lead_time_days: 16, supplier:
+    Northstar Marine Supply part_no: FILTER-005, description: Marine fuel filter,
+    size 15 mm, category: Filtration, unit_price: 211.81, lead_time_days: 10, supplier:
+    Northstar Marine Supply part_no: FILTER-006, description: Marine oil filter, size
+    25 mm, category: Filtration, unit_price: 194.30, lead_time_days: 8, supplier:
+    Bluewater Components part_no: FILTER-007, description: Marine water'
+- doc: catalog.csv
+  page: 1
+  text: 'Filtration, unit_price: 194.30, lead_time_days: 8, supplier: Bluewater Components
+    part_no: FILTER-007, description: Marine water separator, size 30 mm, category:
+    Filtration, unit_price: 112.38, lead_time_days: 10, supplier: Northstar Marine
+    Supply part_no: FILTER-008, description: Marine filter element, size 25 mm, category:
+    Filtration, unit_price: 94.40, lead_time_days: 6, supplier: Bluewater Components
+    part_no: FILTER-009, description: Marine fuel filter, size 30 mm, category: Filtration,
+    unit_price: 75.89, lead_time_days: 18, supplier: Bluewater Components part_no:
+    FILTER-010, description: Marine oil filter, size 15 mm, category: Filtration,
+    unit_price: 14.14, lead_time_days: 3, supplier: Bluewater Components part_no:
+    FILTER-011, description: Marine water separator, size 30 mm,'
+- doc: catalog.csv
+  page: 1
+  text: '14.14, lead_time_days: 3, supplier: Bluewater Components part_no: FILTER-011,
+    description: Marine water separator, size 30 mm, category: Filtration, unit_price:
+    88.07, lead_time_days: 3, supplier: Bluewater Components part_no: FILTER-012,
+    description: Marine filter element, size 15 mm, category: Filtration, unit_price:
+    107.16, lead_time_days: 10, supplier: Bluewater Components part_no: FILTER-013,
+    description: Marine fuel filter, size 15 mm, category: Filtration, unit_price:
+    248.93, lead_time_days: 13, supplier: Bluewater Components part_no: FILTER-014,
+    description: Marine oil filter, size 25 mm, category: Filtration, unit_price:
+    198.06, lead_time_days: 20, supplier: Bluewater Components part_no: FILTER-015,
+    description: Marine water separator, size 10 mm, category: Filtration, unit_price:'
+- doc: catalog.csv
+  page: 1
+  text: 'Bluewater Components part_no: FILTER-015, description: Marine water separator,
+    size 10 mm, category: Filtration, unit_price: 156.17, lead_time_days: 19, supplier:
+    Northstar Marine Supply part_no: FILTER-016, description: Marine filter element,
+    size 20 mm, category: Filtration, unit_price: 63.77, lead_time_days: 4, supplier:
+    Bluewater Components part_no: FILTER-017, description: Marine fuel filter, size
+    15 mm, category: Filtration, unit_price: 46.24, lead_time_days: 9, supplier: Northstar
+    Marine Supply part_no: FILTER-018, description: Marine oil filter, size 20 mm,
+    category: Filtration, unit_price: 306.61, lead_time_days: 10, supplier: Northstar
+    Marine Supply part_no: FILTER-019, description: Marine water separator, size 30
+    mm, category: Filtration, unit_price: 207.94, lead_time_days: 8,'
+- doc: catalog.csv
+  page: 1
+  text: 'FILTER-019, description: Marine water separator, size 30 mm, category: Filtration,
+    unit_price: 207.94, lead_time_days: 8, supplier: Northstar Marine Supply part_no:
+    FILTER-020, description: Marine filter element, size 30 mm, category: Filtration,
+    unit_price: 241.14, lead_time_days: 16, supplier: Bluewater Components'
+- doc: northstar_supplier_terms.pdf
+  page: 1
+  text: Northstar Marine Supply - Purchasing Terms These terms apply to catalogue
+    orders placed with Northstar Marine Supply in USD. A written quotation is valid
+    for 30 calendar days. Catalogue prices exclude tax and freight unless the quotation
+    says otherwise. Orders and payment The minimum order value is USD 250 before tax.
+    Accepted invoices are payable within 30 calendar days of the invoice date (Net
+    30). Disputes must be sent to accounts@northstarmarine.example within 10 calendar
+    days of the invoice date; undisputed amounts remain payable on time. Late balances
+    accrue a 1.0% monthly service charge where permitted by law. Changes and returns
+    An order may be changed without charge before written acceptance. After acceptance,
+    cancellation requires supplier approval and may incur documented costs.
+- doc: northstar_supplier_terms.pdf
+  page: 1
+  text: charge before written acceptance. After acceptance, cancellation requires
+    supplier approval and may incur documented costs. Unused items in original packaging
+    may be returned within 15 calendar days of delivery with a return authorization.
+    A 20% restocking fee applies. Custom-made, installed, or electrically energized
+    parts are not returnable unless defective on arrival. Product and warranty Part
+    numbers and stated specifications identify the ordered item. The supplier will
+    correct a confirmed picking error at no charge when reported within 5 business
+    days. Warranty coverage and delivery estimates are stated in the separate delivery
+    and warranty document. Catalogue lead times are estimates, not dispatch guarantees.
+    Disputes Contact the account desk at orders@northstarmarine.example. The
+- doc: northstar_supplier_terms.pdf
+  page: 1
+  text: lead times are estimates, not dispatch guarantees. Disputes Contact the account
+    desk at orders@northstarmarine.example. The supplier acknowledges a written order
+    question within 2 business days. These terms do not replace a signed customer
+    contract.
+tools:
+- name: csv_lookup
+  justification: To fetch the unit prices and lead times from the catalog.csv file,
+    which is necessary for comparing supplier prices and delivery terms.
+output_contract:
+  answer: string
+  citations:
+  - doc: string
+    page: integer
+  refused: boolean

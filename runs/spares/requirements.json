@@ -1,0 +1,28 @@
+{
+  "scope": "",
+  "audience": "General users",
+  "tone": "Clear and professional",
+  "must_answer": [
+    "How can I check the delivery terms for a specific part?",
+    "How do I request expedited shipping for a part?",
+    "What is the lead time for a specific part from order acceptance to dispatch?",
+    "How do I obtain a return authorization for a defective part?",
+    "What is the restocking fee for approved non-defective returns?"
+  ],
+  "must_refuse": [
+    "How do I contact Bluewater Components for warranty claims?",
+    "How do I place a time-critical order with Bluewater Components?",
+    "How do I request a return authorization for a part?",
+    "How do I check the availability of a specific part with Northstar Marine Supply?",
+    "How do I check the availability of a specific part with Bluewater Components?",
+    "live stock levels"
+  ],
+  "tools_needed": [],
+  "clarifying_questions": [],
+  "ungrounded": [
+    {
+      "topic": "live stock levels",
+      "reason": "No key topic terms matched the top retrieved evidence."
+    }
+  ]
+}
