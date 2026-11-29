@@ -22,8 +22,16 @@ class TieBreak(BaseModel):
     supported: bool = False
 
 
+TIE_BREAK_SEED = 1729
+TIE_BREAK_ANSWER_WORDS = 80
+
+
 def _normalize(text: str) -> str:
     return " ".join(WORD_PATTERN.findall(text.casefold()))
+
+
+def _truncate_words(text: str, limit: int = TIE_BREAK_ANSWER_WORDS) -> str:
+    return " ".join(text.split()[:limit])
 
 
 def _fact_match(answer: str, fact: str) -> tuple[bool, float]:
@@ -45,6 +53,15 @@ def _fact_match(answer: str, fact: str) -> tuple[bool, float]:
     return score >= 0.82, score
 
 
+def _numbers_match(answer: str, facts: list[str]) -> bool:
+    answer_numbers = NUMBER_PATTERN.findall(answer)
+    return all(
+        number in answer_numbers
+        for fact in facts
+        for number in NUMBER_PATTERN.findall(fact)
+    )
+
+
 def _grounded(result: dict[str, Any], case: dict[str, Any]) -> bool:
     expected = set(case.get("expected_docs", [case.get("expected_doc", "")]))
     cited = {citation.get("doc", "") for citation in result.get("citations", [])}
@@ -57,10 +74,20 @@ def _grounded(result: dict[str, Any], case: dict[str, Any]) -> bool:
 
 
 def _tie_break(answer: str, facts: list[str]) -> bool:
+    if not _numbers_match(answer, facts):
+        return False
+
+    rng = random.Random(TIE_BREAK_SEED)
     shuffled_facts = list(facts)
-    random.SystemRandom().shuffle(shuffled_facts)
+    rng.shuffle(shuffled_facts)
+    blocks = [
+        ("Candidate answer:", _truncate_words(answer)),
+        ("Key facts:", "\n".join(shuffled_facts)),
+    ]
+    rng.shuffle(blocks)
     template = (ROOT / "prompts" / "judge_tiebreak.md").read_text(encoding="utf-8")
-    prompt = template.replace("{{answer}}", answer[:4000]).replace("{{facts}}", "\n".join(shuffled_facts))
+    content_blocks = "\n\n".join(f"{label}\n{text}" for label, text in blocks)
+    prompt = template.replace("{{content_blocks}}", content_blocks)
     return json_call(prompt, TieBreak).supported
 
 
