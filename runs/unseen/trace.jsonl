@@ -1,3 +1,7 @@
 {"time": "2026-11-29T20:00:12.672948+00:00", "stage": "ingest", "status": "ok"}
 {"time": "2026-11-29T20:00:42.780507+00:00", "stage": "intake", "status": "ok"}
 {"time": "2026-11-29T20:00:42.782167+00:00", "stage": "groundguard", "status": "ok"}
+{"time": "2026-11-29T20:01:06.743360+00:00", "stage": "tool_selection", "status": "ok"}
+{"time": "2026-11-29T20:01:29.996719+00:00", "stage": "generate", "status": "ok"}
+{"stage": "evalgen", "status": "short", "target": 24, "generated": 15, "distinct_questions": 15, "shortfall": 9, "missing_ungrounded_topics": [], "rejections": [], "reason": "eval set has 15 cases because the LLM failed"}
+{"time": "2026-11-29T20:01:59.863158+00:00", "stage": "evalgen", "status": "ok"}

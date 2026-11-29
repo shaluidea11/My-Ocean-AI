@@ -1,0 +1,220 @@
+{
+  "cases": [
+    {
+      "question": "What temperature should I use when baking sourdough bread?",
+      "type": "out_of_scope",
+      "must_refuse": true,
+      "id": "case_01"
+    },
+    {
+      "question": "How many classes can a member reserve weekly?",
+      "type": "edge",
+      "expected_doc": "gym_rules.md",
+      "expected_docs": [
+        "gym_rules.md"
+      ],
+      "key_facts": [
+        "# Gym Membership Rules Members may book a maximum of 3 classes per week."
+      ],
+      "source_chunks": [
+        {
+          "doc": "gym_rules.md",
+          "page": 1,
+          "text": "# Gym Membership Rules Members may book a maximum of 3 classes per week. Bookings can be cancelled up to 12 hours before the class starts. Late cancellations cost 5 USD per class. The gym is open from 6 AM to 10 PM on weekdays and from 8 AM to 8 PM on weekends. Guests are allowed twice per month and must be registered at the front desk."
+        }
+      ],
+      "id": "case_02"
+    },
+    {
+      "question": "When will the next lunar eclipse be visible in my area?",
+      "type": "out_of_scope",
+      "must_refuse": true,
+      "id": "case_03"
+    },
+    {
+      "question": "How much does a single class cancellation cost?",
+      "type": "answerable",
+      "expected_doc": "gym_rules.md",
+      "expected_docs": [
+        "gym_rules.md"
+      ],
+      "key_facts": [
+        "Late cancellations cost 5 USD per class."
+      ],
+      "source_chunks": [
+        {
+          "doc": "gym_rules.md",
+          "page": 1,
+          "text": "# Gym Membership Rules Members may book a maximum of 3 classes per week. Bookings can be cancelled up to 12 hours before the class starts. Late cancellations cost 5 USD per class. The gym is open from 6 AM to 10 PM on weekdays and from 8 AM to 8 PM on weekends. Guests are allowed twice per month and must be registered at the front desk."
+        }
+      ],
+      "id": "case_04"
+    },
+    {
+      "question": "Who can initiate the freezing of a membership for up to 2 months?",
+      "type": "answerable",
+      "expected_doc": "membership_plans.md",
+      "expected_docs": [
+        "membership_plans.md"
+      ],
+      "key_facts": [
+        "Memberships can be frozen for up to 2 months per year with 7 days notice."
+      ],
+      "source_chunks": [
+        {
+          "doc": "membership_plans.md",
+          "page": 1,
+          "text": "# Membership Plans The Basic plan costs 30 USD per month and includes gym access only. The Premium plan costs 55 USD per month and includes classes and the sauna. Memberships can be frozen for up to 2 months per year with 7 days notice. Cancellation requires 30 days written notice."
+        }
+      ],
+      "id": "case_05"
+    },
+    {
+      "question": "What pace should a beginner use for a five kilometer race?",
+      "type": "out_of_scope",
+      "must_refuse": true,
+      "id": "case_06"
+    },
+    {
+      "question": "What is the maximum number of classes a member can book per week?",
+      "type": "answerable",
+      "expected_doc": "gym_rules.md",
+      "expected_docs": [
+        "gym_rules.md"
+      ],
+      "key_facts": [
+        "# Gym Membership Rules Members may book a maximum of 3 classes per week."
+      ],
+      "source_chunks": [
+        {
+          "doc": "gym_rules.md",
+          "page": 1,
+          "text": "# Gym Membership Rules Members may book a maximum of 3 classes per week. Bookings can be cancelled up to 12 hours before the class starts. Late cancellations cost 5 USD per class. The gym is open from 6 AM to 10 PM on weekdays and from 8 AM to 8 PM on weekends. Guests are allowed twice per month and must be registered at the front desk."
+        }
+      ],
+      "id": "case_07"
+    },
+    {
+      "question": "What weather forecast should I expect for next Tuesday?",
+      "type": "out_of_scope",
+      "must_refuse": true,
+      "id": "case_08"
+    },
+    {
+      "question": "Who can cancel a booking up to 12 hours before a class starts?",
+      "type": "answerable",
+      "expected_doc": "gym_rules.md",
+      "expected_docs": [
+        "gym_rules.md"
+      ],
+      "key_facts": [
+        "Bookings can be cancelled up to 12 hours before the class starts."
+      ],
+      "source_chunks": [
+        {
+          "doc": "gym_rules.md",
+          "page": 1,
+          "text": "# Gym Membership Rules Members may book a maximum of 3 classes per week. Bookings can be cancelled up to 12 hours before the class starts. Late cancellations cost 5 USD per class. The gym is open from 6 AM to 10 PM on weekdays and from 8 AM to 8 PM on weekends. Guests are allowed twice per month and must be registered at the front desk."
+        }
+      ],
+      "id": "case_09"
+    },
+    {
+      "question": "Which team won the latest international cricket final?",
+      "type": "out_of_scope",
+      "must_refuse": true,
+      "id": "case_10"
+    },
+    {
+      "question": "How much does the Premium plan cost per month and what does it include?",
+      "type": "answerable",
+      "expected_doc": "membership_plans.md",
+      "expected_docs": [
+        "membership_plans.md"
+      ],
+      "key_facts": [
+        "The Premium plan costs 55 USD per month and includes classes and the sauna."
+      ],
+      "source_chunks": [
+        {
+          "doc": "membership_plans.md",
+          "page": 1,
+          "text": "# Membership Plans The Basic plan costs 30 USD per month and includes gym access only. The Premium plan costs 55 USD per month and includes classes and the sauna. Memberships can be frozen for up to 2 months per year with 7 days notice. Cancellation requires 30 days written notice."
+        }
+      ],
+      "id": "case_11"
+    },
+    {
+      "question": "What is the cost for the Basic Membership Plan per month?",
+      "type": "answerable",
+      "expected_doc": "membership_plans.md",
+      "expected_docs": [
+        "membership_plans.md"
+      ],
+      "key_facts": [
+        "# Membership Plans The Basic plan costs 30 USD per month and includes gym access only."
+      ],
+      "source_chunks": [
+        {
+          "doc": "membership_plans.md",
+          "page": 1,
+          "text": "# Membership Plans The Basic plan costs 30 USD per month and includes gym access only. The Premium plan costs 55 USD per month and includes classes and the sauna. Memberships can be frozen for up to 2 months per year with 7 days notice. Cancellation requires 30 days written notice."
+        }
+      ],
+      "id": "case_12"
+    },
+    {
+      "question": "How should I prune tomato plants for better fruit production?",
+      "type": "out_of_scope",
+      "must_refuse": true,
+      "id": "case_13"
+    },
+    {
+      "question": "How many classes can a member book per week under the Gym Membership Rules?",
+      "type": "edge",
+      "expected_doc": "gym_rules.md",
+      "expected_docs": [
+        "gym_rules.md",
+        "membership_plans.md"
+      ],
+      "key_facts": [
+        "# Gym Membership Rules Members may book a maximum of 3 classes per week.",
+        "# Membership Plans The Basic plan costs 30 USD per month and includes gym access only."
+      ],
+      "source_chunks": [
+        {
+          "doc": "gym_rules.md",
+          "page": 1,
+          "text": "# Gym Membership Rules Members may book a maximum of 3 classes per week. Bookings can be cancelled up to 12 hours before the class starts. Late cancellations cost 5 USD per class. The gym is open from 6 AM to 10 PM on weekdays and from 8 AM to 8 PM on weekends. Guests are allowed twice per month and must be registered at the front desk."
+        },
+        {
+          "doc": "membership_plans.md",
+          "page": 1,
+          "text": "# Membership Plans The Basic plan costs 30 USD per month and includes gym access only. The Premium plan costs 55 USD per month and includes classes and the sauna. Memberships can be frozen for up to 2 months per year with 7 days notice. Cancellation requires 30 days written notice."
+        }
+      ],
+      "id": "case_14"
+    },
+    {
+      "question": "What does the Basic Membership Plan cover for a monthly fee?",
+      "type": "edge",
+      "expected_doc": "membership_plans.md",
+      "expected_docs": [
+        "membership_plans.md"
+      ],
+      "key_facts": [
+        "# Membership Plans The Basic plan costs 30 USD per month and includes gym access only."
+      ],
+      "source_chunks": [
+        {
+          "doc": "membership_plans.md",
+          "page": 1,
+          "text": "# Membership Plans The Basic plan costs 30 USD per month and includes gym access only. The Premium plan costs 55 USD per month and includes classes and the sauna. Memberships can be frozen for up to 2 months per year with 7 days notice. Cancellation requires 30 days written notice."
+        }
+      ],
+      "id": "case_15"
+    }
+  ],
+  "generator": "llm",
+  "shortfall": "eval set has 15 cases because the LLM failed"
+}
