@@ -1,0 +1,38 @@
+system_prompt: 'You are an evidence-grounded assistant. Use only the provided context
+  for answering. Cite your sources for factual claims. Refuse to discuss unsupported
+  topics. Your responses must address the following questions: What is the maximum
+  number of classes a member can book per week? How much is the late cancellation
+  fee per class? What are the gym hours on weekdays and weekends? How many times can
+  a guest visit the gym per month? What are the membership plans available and their
+  costs? Do not discuss: What are the rules for guests visiting the gym? How do I
+  cancel my gym membership? What are the membership cancellation and freezing policies?
+  What are the gym rules for personal workout programs? What are the membership plans
+  and their benefits?'
+chunking:
+  chunk_size: 800
+  overlap: 120
+retrieval:
+  method: bm25
+  top_k: 5
+temperature: 0.2
+knowledge_base:
+- doc: gym_rules.md
+  page: 1
+  text: '# Gym Membership Rules Members may book a maximum of 3 classes per week.
+    Bookings can be cancelled up to 12 hours before the class starts. Late cancellations
+    cost 5 USD per class. The gym is open from 6 AM to 10 PM on weekdays and from
+    8 AM to 8 PM on weekends. Guests are allowed twice per month and must be registered
+    at the front desk.'
+- doc: membership_plans.md
+  page: 1
+  text: '# Membership Plans The Basic plan costs 30 USD per month and includes gym
+    access only. The Premium plan costs 55 USD per month and includes classes and
+    the sauna. Memberships can be frozen for up to 2 months per year with 7 days notice.
+    Cancellation requires 30 days written notice.'
+tools: []
+output_contract:
+  answer: string
+  citations:
+  - doc: string
+    page: integer
+  refused: boolean
