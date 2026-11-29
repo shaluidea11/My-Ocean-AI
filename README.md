@@ -2,6 +2,10 @@
 
 ForgeAI turns a short brief and a folder of policy or reference documents into a tested, document-grounded assistant definition and an honest quality report. Runs are unattended with `--auto` and write their artifacts under `runs/<name>/`.
 
+## Demo video
+
+https://<your-video-link>
+
 ## Architecture
 
 ```text
