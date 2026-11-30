@@ -4,7 +4,7 @@ ForgeAI turns a short brief and a folder of policy or reference documents into a
 
 ## Demo video
 
-https://drive.google.com/file/d/11o9_f7UxKFLpO8_wUspQqOJzVYOITyxJ/view?usp=sharing
+https://drive.google.com/file/d/1YryVvyie1fTWBJjMyJ1iQOZ8BqMkek8A/view?usp=sharing
 
 ## Architecture
 
